@@ -17,14 +17,14 @@ A Blue Team lab that deploys a Wazuh 4.14.11 SIEM, connects a Windows and a Linu
 
 ## Full Report
 
-The step-by-step documentation, commands, configuration snippets, test results and alert analysis are in [`Wazuh_SIEM_FIM_Lab_Report.pdf`](Wazuh_SIEM_FIM_Lab_Report.pdf).
+The step-by-step documentation, commands, configuration snippets, test results and alert analysis are in [`Wazuh_SIEM_FIM_Lab_Report.pdf`](Wazuh_SIEM_Deployment_Report.pdf).
 
 ## Repository Contents
 
 ```
 .
 ├── README.md
-└── Wazuh_SIEM_FIM_Lab_Report.pdf
+└── Wazuh_SIEM_Deployment_Report.pdf
 ```
 
 ## Tools
